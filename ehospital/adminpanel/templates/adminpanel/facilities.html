@@ -1,0 +1,12 @@
+<html>
+<body>
+<h2>Facility Management</h2>
+
+<ul>
+{% for facility in facilities %}
+    <li>{{ facility.name }} - {{ facility.location }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>

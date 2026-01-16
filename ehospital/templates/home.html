@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EHospital</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container text-center py-5">
+
+        <h1 class="mb-5 display-4 fw-bold text-gradient" style="background: linear-gradient(90deg, #0d6efd, #6610f2); -webkit-background-clip: text; color: transparent;">
+            Welcome to EHospital
+        </h1>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- Patient Dashboard -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 hover-scale">
+                    <div class="card-body text-center">
+                        <i class="bi bi-person-fill text-primary display-3 mb-3"></i>
+                        <h4 class="card-title text-primary mb-3">Patient Dashboard</h4>
+                        <a href="{% url 'patient:login' %}" class="btn btn-primary btn-lg m-1">Login</a>
+                        <a href="{% url 'patient:register' %}" class="btn btn-outline-primary btn-lg m-1">Register</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Dashboard -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 hover-scale">
+                    <div class="card-body text-center">
+                        <i class="bi bi-shield-lock-fill text-success display-3 mb-3"></i>
+                        <h4 class="card-title text-success mb-3">Admin Panel</h4>
+                        <a href="{% url 'adminpanel:login' %}" class="btn btn-success btn-lg m-1">Login</a>
+                        <a href="{% url 'adminpanel:register' %}" class="btn btn-outline-success btn-lg m-1">Register</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctor Dashboard -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0 rounded-4 hover-scale">
+                    <div class="card-body text-center">
+                        <i class="bi bi-heart-pulse-fill text-danger display-3 mb-3"></i>
+                        <h4 class="card-title text-danger mb-3">Doctor Dashboard</h4>
+                        <a href="{% url 'doctor:login' %}" class="btn btn-danger btn-lg m-1">Login</a>
+                        <a href="{% url 'doctor:register' %}" class="btn btn-outline-danger btn-lg m-1">Register</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Optional hover effect -->
+    <style>
+        .hover-scale:hover {
+            transform: translateY(-5px) scale(1.03);
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
